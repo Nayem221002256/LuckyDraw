@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainRoot"
+    android:background="#EEF1F6"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:paddingStart="14dp"
+    android:paddingTop="14dp"
+    android:paddingEnd="14dp"
+    android:paddingBottom="14dp">
+
+    <LinearLayout
+        android:id="@+id/mainContainer"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- CARD -->
+        <LinearLayout
+            android:id="@+id/entryCard"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card"
+            android:elevation="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp">
+
+            <!-- 🔥 LOGO (UPDATED) -->
+            <ImageView
+                android:src="@drawable/logo"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- TITLE -->
+            <TextView
+                android:id="@+id/titleText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome to LuckyDraw"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:textColor="#1D2A44"
+                android:gravity="center"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="18dp"/>
+
+            <!-- EMAIL -->
+            <EditText
+                android:id="@+id/emailInput"
+                android:hint="Phone or Email"
+                android:textColorHint="#6B778D"
+                android:textColor="#1E2A44"
+                android:textSize="16sp"
+                android:background="@drawable/bg_input"
+                android:drawableStart="@android:drawable/ic_menu_myplaces"
+                android:drawablePadding="10dp"
+                android:padding="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- PASSWORD -->
+            <EditText
+                android:id="@+id/passwordInput"
+                android:hint="Password"
+                android:textColorHint="#6B778D"
+                android:textColor="#1E2A44"
+                android:textSize="16sp"
+                android:background="@drawable/bg_input"
+                android:inputType="textPassword"
+                android:drawableStart="@android:drawable/ic_lock_lock"
+                android:drawablePadding="10dp"
+                android:padding="12dp"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- LOGIN -->
+            <Button
+                android:id="@+id/loginBtn"
+                android:text="Login"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_btn_blue"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:layout_marginTop="14dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+
+            <!-- REGISTER -->
+            <Button
+                android:id="@+id/registerBtn"
+                android:text="Register"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_btn_blue"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+
+            <!-- FORGOT -->
+            <TextView
+                android:id="@+id/forgotText"
+                android:text="Forgot Password?"
+                android:textColor="#5A667D"
+                android:textSize="15sp"
+                android:gravity="center"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- GUEST -->
+            <Button
+                android:id="@+id/guestBtn"
+                android:text="Continue as Guest"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_btn_blue"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
