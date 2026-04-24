@@ -84,7 +84,7 @@ public class HomeActivity extends AppCompatActivity {
         });
         ViewCompat.requestApplyInsets(homeRoot);
 
-        for (int number = 1; number <= 50; number++) {
+        for (int number = 1; number <= 56; number++) {
             Button btn = new Button(this);
             btn.setText(String.valueOf(number));
             btn.setAllCaps(false);
@@ -114,10 +114,6 @@ public class HomeActivity extends AppCompatActivity {
                     normalBg.setCornerRadius(dpToPx(6));
                     btn.setBackground(normalBg);
                 } else {
-                    if (selected.size() >= 5) {
-                        Toast.makeText(this, "You can select up to 5 numbers", Toast.LENGTH_SHORT).show();
-                        return;
-                    }
                     selectedSet.add(num);
                     selected.add(num);
                     btn.setTextColor(Color.WHITE);
@@ -133,17 +129,18 @@ public class HomeActivity extends AppCompatActivity {
         }
 
         buyBtn.setOnClickListener(v -> {
-            if (selected.size() != 5) {
-                Toast.makeText(this, "Please pick exactly 5 numbers", Toast.LENGTH_SHORT).show();
+            if (selected.isEmpty()) {
+                Toast.makeText(this, "Please pick at least 1 number", Toast.LENGTH_SHORT).show();
                 return;
             }
-            Toast.makeText(this, "Ticket purchase successful", Toast.LENGTH_SHORT).show();
-            openResultScreen();
+            Intent intent = new Intent(HomeActivity.this, BuyTicketsActivity.class);
+            intent.putIntegerArrayListExtra("selected_numbers", selected);
+            startActivity(intent);
         });
 
         resultBtn.setOnClickListener(v -> {
-            if (selected.size() != 5) {
-                Toast.makeText(this, "Please pick exactly 5 numbers", Toast.LENGTH_SHORT).show();
+            if (selected.isEmpty()) {
+                Toast.makeText(this, "Please pick at least 1 number", Toast.LENGTH_SHORT).show();
                 return;
             }
             openResultScreen();

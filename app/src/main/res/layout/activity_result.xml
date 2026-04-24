@@ -60,6 +60,7 @@
             android:background="#E6EAF1" />
 
         <TextView
+            android:id="@+id/winningLabel"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center_horizontal"
@@ -87,12 +88,14 @@
             android:textSize="16sp" />
 
         <View
+            android:id="@+id/dividerBeforeYourNumbers"
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_marginTop="16dp"
             android:background="#E6EAF1" />
 
         <TextView
+            android:id="@+id/yourNumbersLabel"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center_horizontal"
